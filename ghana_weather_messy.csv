@@ -1,0 +1,18 @@
+region,temperature_celsius,humidity,condition
+Greater Accra,31°C,70%,Sunny
+Ashanti,,80%,Cloudy
+Volta,28,,Rainy
+Central,30.5,N/A,Partly Cloudy
+Western,29,78,
+Eastern,27.2,82%,cloudy
+Northern,34,60%,SUNNY
+Savannah,33.0,,Hot
+Upper East,35C,55%,dry
+Upper West,34.1,57,Dry
+Bono,28,80,Cloudy
+Bono East,29,79%,Partly cloudy
+Ahafo,,81%,Rainy
+Oti,30,76%,sunny
+North East,33°C,62%,Hot
+Western North,28.4,83%,rainy
+Upper West,34.1,57,Dry
